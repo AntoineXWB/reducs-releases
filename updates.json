@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "reducs@extension.local": {
+      "updates": [
+        {
+          "version": "0.2.0",
+          "update_link": "https://github.com/AntoineXWB/reducs-releases/releases/download/v0.2.0/reducs-0.2.0.xpi",
+          "update_hash": "sha256:5d87a4df5497c7d7fc75fd8d46b6019e34f401eea2ea28ec580029a29a189231",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
